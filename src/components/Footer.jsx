@@ -56,6 +56,6 @@ export default function Footer() {
           <p style={{ fontSize: 13, color: 'var(--gold)' }}>Built with ♥ for remarkable travel experiences</p>
         </div>
       </div>
-    </footer>
+    </footer> 
   );
 }
